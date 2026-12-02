@@ -1,55 +1,36 @@
-
-![Frame 1](https://github.com/user-attachments/assets/71e8ffd4-8493-4002-a208-8e2580fb229f)
-
-
-
-###
-
-<h1 align="center">Hey there 👋</h1>
-
-###
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/luanlimae/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  
-  
-</div>
-
-###
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" width="52" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" width="52" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:bf91f3,100:38bdae&height=200&section=header&text=Luan%20Eufrasio&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer&descAlignY=56&descSize=18" width="100%" alt="Luan Eufrasio — Software Engineer"/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luaneufrasio&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=ocean_dark&locale=en&hide_border=true&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=luaneufrasio&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=ocean_dark&hide_border=true&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=luaneufrasio&locale=en&mode=daily&theme=ocean_dark&hide_border=true&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=580&lines=Ol%C3%A1%2C+eu+sou+o+Luan+%F0%9F%91%8B;Software+Engineer+direto+do+Par%C3%A1+%F0%9F%8C%B3;Do+c%C3%B3digo+a+experi%C3%AAncias+reais+%F0%9F%9A%80" alt="Olá, eu sou o Luan"/>
 </div>
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/l/count.svg?"  />
+  <a href="https://www.linkedin.com/in/luanlimae/"><img src="https://img.shields.io/badge/LinkedIn-70a5fd?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://portfolioluan.pages.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-bf91f3?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfólio"/></a>
+  <img src="https://komarev.com/ghpvc/?username=luaneufrasio&style=for-the-badge&color=38bdae&label=VISITAS" alt="Visitas"/>
 </div>
 
+### 🛠 Tecnologias
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko"   />
+  <img src="./profile/stack.svg" alt="Rust, Flutter, Dart, TypeScript, React, Node.js, CSS, Git, Claude, Gemini"/>
 </div>
 
+### 📊 Estatísticas
 
+<div align="center">
+  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=luaneufrasio&background=1a1b27&ring=bf91f3&fire=fe428e&currStreakLabel=70a5fd&sideLabels=38bdae&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+</div>
+
+### 🐍 Contribuições
+
+<div align="center">
+  <img src="./profile/snake.svg" alt="Cobrinha comendo as contribuições"/>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdae,50:bf91f3,100:70a5fd&height=110&section=footer" width="100%" alt=""/>
