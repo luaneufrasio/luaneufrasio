@@ -33,4 +33,10 @@
   <img src="./profile/snake.svg" alt="Cobrinha comendo as contribuições"/>
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=1a1b27&quoteColor=c9d1d9&authorColor=38bdae&symbolColor=bf91f3" alt="Frase aleatória"/>
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdae,50:bf91f3,100:70a5fd&height=110&section=footer" width="100%" alt=""/>
